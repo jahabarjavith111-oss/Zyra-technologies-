@@ -35,6 +35,9 @@ const APK_V3_URL =
 const APK_V4_URL =
   "https://github.com/jahabarjavith111-oss/Zyra-technologies-/releases/download/zelda-android-v4-0.1.0/ZELDA-v4-0.1.0.apk";
 
+const APK_V5_URL =
+  "https://github.com/jahabarjavith111-oss/Zyra-technologies-/releases/download/zelda-android-v5-5.0.0/ZELDA-v5-5.0.0.apk";
+
 const DOWNLOADS = [
   {
     id: "download",
@@ -68,6 +71,17 @@ const DOWNLOADS = [
     filename: "ZELDA-v3-0.1.0.apk",
     button: "Download ZELDA v3 APK",
     note: "After downloading, open the file and allow installation from this source. This installs as a separate app from ZELDA v2.",
+  },
+  {
+    id: "download-v5",
+    label: "ANDROID APP · V5",
+    title: "Download ZELDA v5",
+    description: "Updated ZELDA Women Safety Guardian application.",
+    details: "Install the ZELDA v5 APK directly on your Android phone. Version 5.0.0 · 157 MB.",
+    url: APK_V5_URL,
+    filename: "ZELDA-v5-5.0.0.apk",
+    button: "Download ZELDA v5 APK",
+    note: "After downloading, open the file and allow installation from this source. This installs as a separate app from ZELDA v2, v3 and v4.",
   },
 ];
 
